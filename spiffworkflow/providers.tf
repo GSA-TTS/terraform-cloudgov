@@ -1,5 +1,5 @@
 terraform {
-  required_version = "1.17.2"
+  required_version = "1.17.3"
   required_providers {
     cloudfoundry = {
       source  = "cloudfoundry/cloudfoundry"
@@ -7,7 +7,7 @@ terraform {
     }
     docker = {
       source  = "kreuzwerker/docker"
-      version = "3.0.2"
+      version = "3.9.0"
     }
   }
 }
